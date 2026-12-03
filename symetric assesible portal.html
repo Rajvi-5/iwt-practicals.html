@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Accessible Student Portal</title>
+<style>
+body{font-family:Arial;margin:0;line-height:1.6;background:#f7f7f7;color:#222} header,footer{background:#17365d;color:white;padding:20px}
+nav a{color:white;margin-right:15px} main{max-width:900px;margin:auto;padding:20px} section{background:white;padding:20px;margin:15px 0;border-radius:10px}
+label{display:block;margin-top:10px} input,textarea,select,button{font:inherit;padding:10px;max-width:100%}
+button{background:#17365d;color:white;border:0;border-radius:5px;cursor:pointer} :focus{outline:3px solid #ffbf47;outline-offset:2px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:10px;top:10px;background:white;color:black;padding:10px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><h1>Accessible College Portal</h1><nav aria-label="Main navigation"><a href="#about">About</a><a href="#courses">Courses</a><a href="#contact">Contact</a></nav></header>
+<main id="main">
+<section id="about"><h2>About the Portal</h2><p>This page uses semantic HTML, labels, alternative text, keyboard-friendly controls and accessible feedback.</p><img src="https://via.placeholder.com/700x180?text=College+Campus" alt="College campus placeholder image"></section>
+<section id="courses"><h2>Courses</h2><article><h3>Web Development</h3><p>Learn HTML, CSS, JavaScript and responsive design.</p></article></section>
+<section id="contact"><h2>Contact Form</h2><form onsubmit="event.preventDefault();document.getElementById('status').textContent='Form submitted successfully.'">
+<label for="fullName">Full name</label><input id="fullName" name="fullName" autocomplete="name" required>
+<label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required>
+<label for="query">Your message</label><textarea id="query" name="query" required></textarea>
+<button type="submit">Send message</button><p id="status" aria-live="polite"></p></form></section>
+</main><footer><p>&copy; 2026 College Portal</p></footer>
+</body>
+</html>

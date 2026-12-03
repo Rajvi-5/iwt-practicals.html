@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>cartly</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <style>
+
+        body {
+            background-color: #f5f5f5;
+        }
+
+        /* Product Image Size */
+        .product-img {
+            width: 100%;
+            height: 100px;
+            object-fit: cover;
+        }
+
+        .product-card {
+            height: 100%;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: scale(1.02);
+        }
+
+        .price {
+            color: green;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* Product details are hidden */
+        .product-detail {
+            display: none;
+        }
+
+        /* Only selected product is displayed */
+        .product-detail:target {
+            display: block;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container">
+        <span class="navbar-brand mb-0 h1">
+            🛍️ cartly
+        </span>
+    </div>
+</nav>
+
+
+<!-- ================= HOME / PRODUCT PAGE ================= -->
+
+<div class="container mt-4" id="home">
+
+    <h2 class="text-center mb-4">
+        Our Products
+    </h2>
+
+
+    <!-- ================= PAGE 1 ================= -->
+
+    <div id="page1">
+
+        <div class="row g-3">
+
+            <!-- Product 1 -->
+            <div class="col-3">
+                <div class="card product-card shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab"
+                         class="card-img-top product-img"
+                         alt="T-Shirt">
+
+                    <div class="card-body text-center">
+                        <h5>T-Shirt</h5>
+
+                        <p class="price">₹599</p>
+
+                        <a href="#p1"
+                           class="btn btn-primary btn-sm">
+                           View Product
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- Product 2 -->
+            <div class="col-3">
+                <div class="card product-card shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff"
+                         class="card-img-top product-img"
+                         alt="Sports Shoes">
+
+                    <div class="card-body text-center">
+                        <h5>Sports Shoes</h5>
+
+                        <p class="price">₹1,999</p>
+
+                        <a href="#p2"
+                           class="btn btn-primary btn-sm">
+                           View Product
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- Product 3 -->
+            <div class="col-3">
+                <div class="card product-card shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+                         class="card-img-top product-img"
+                         alt="Smart Watch">
+
+                    <div class="card-body text-center">
+                        <h5>Smart Watch</h5>
+
+                        <p class="price">₹2,499</p>
+
+                        <a href="#p3"
+                           class="btn btn-primary btn-sm">
+                           View Product
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- Product 4 -->
+            <div class="col-3">
+                <div class="card product-card shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62"
+                         class="card-img-top product-img"
+                         alt="College Bag">
+
+                    <div class="card-body text-center">
+                        <h5>College Bag</h5>
+
+                        <p class="price">₹899</p>
+
+                        <a href="#p4"
+                           class="btn btn-primary btn-sm">
+                           View Product
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <br>
+
+        <!-- Page Navigation -->
+        <div class="text-center">
+            <a href="#page2"
+               class="btn btn-dark">
+               Next Page →
+            </a>
+        </div>
+
+    </div>
+
+
+    <!-- ================= PAGE 2 ================= -->
+
+    <div id="page2">
+
+        <h3 class="text-center mt-5 mb-3">
+            Page 2
+        </h3>
+
+        <div class="row g-3">
+
+            <!-- Product 5 -->
+            <div class="col-3">
+                <div class="card product-card shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1542272604-787c3835535d"
+                         class="card-img-top product-img"
+                         alt="Blue Jeans">
+
+                    <div class="card-body text-center">
+                        <h5>Blue Jeans</h5>
+
+                        <p class="price">₹1,299</p>
+
+                        <a href="#p5"
+                           class="btn btn-primary btn-sm">
+                           View Product
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- Product 6 -->
+            <div class="col-3">
+                <div class="card product-card shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+                         class="card-img-top product-img"
+                         alt="Headphones">
+
+                    <div class="card-body text-center">
+                        <h5>Headphones</h5>
+
+                        <p class="price">₹1,499</p>
+
+                        <a href="#p6"
+                           class="btn btn-primary btn-sm">
+                           View Product
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- Product 7 -->
+            <div class="col-3">
+                <div class="card product-card shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083"
+                         class="card-img-top product-img"
+                         alt="Sunglasses">
+
+                    <div class="card-body text-center">
+                        <h5>Sunglasses</h5>
+
+                        <p class="price">₹799</p>
+
+                        <a href="#p7"
+                           class="btn btn-primary btn-sm">
+                           View Product
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- Product 8 -->
+            <div class="col-3">
+                <div class="card product-card shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3"
+                         class="card-img-top product-img"
+                         alt="Handbag">
+
+                    <div class="card-body text-center">
+                        <h5>Handbag</h5>
+
+                        <p class="price">₹1,799</p>
+
+                        <a href="#p8"
+                           class="btn btn-primary btn-sm">
+                           View Product
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <br>
+
+        <div class="text-center">
+            <a href="#home"
+               class="btn btn-secondary">
+               ← Previous
+            </a>
+
+            <a href="#page3"
+               class="btn btn-dark">
+               Next →
+            </a>
+        </div>
+
+    </div>
+
+
+    <!-- ================= PAGE 3 ================= -->
+
+    <div id="page3">
+
+        <h3 class="text-center mt-5 mb-3">
+            Page 3
+        </h3>
+
+        <div class="row g-3">
+
+            <!-- Product 9 -->
+            <div class="col-3">
+                <div class="card product-card shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+                         class="card-img-top product-img"
+                         alt="Women's Dress">
+
+                    <div class="card-body text-center">
+                        <h5>Women's Dress</h5>
+
+                        <p class="price">₹1,599</p>
+
+                        <a href="#p9"
+                           class="btn btn-primary btn-sm">
+                           View Product
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- Product 10 -->
+            <div class="col-3">
+                <div class="card product-card shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10"
+                         class="card-img-top product-img"
+                         alt="Formal Shirt">
+
+                    <div class="card-body text-center">
+                        <h5>Formal Shirt</h5>
+
+                        <p class="price">₹1,099</p>
+
+                        <a href="#p10"
+                           class="btn btn-primary btn-sm">
+                           View Product
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- Product 11 -->
+            <div class="col-3">
+                <div class="card product-card shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3"
+                         class="card-img-top product-img"
+                         alt="Winter Jacket">
+
+                    <div class="card-body text-center">
+                        <h5>Winter Jacket</h5>
+
+                        <p class="price">₹2,499</p>
+
+                        <a href="#p11"
+                           class="btn btn-primary btn-sm">
+                           View Product
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- Product 12 -->
+            <div class="col-3">
+                <div class="card product-card shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d"
+                         class="card-img-top product-img"
+                         alt="Leather Wallet">
+
+                    <div class="card-body text-center">
+                        <h5>Leather Wallet</h5>
+
+                        <p class="price">₹699</p>
+
+                        <a href="#p12"
+                           class="btn btn-primary btn-sm">
+                           View Product
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <br>
+
+        <div class="text-center">
+
+            <a href="#page2"
+               class="btn btn-secondary">
+               ← Previous
+            </a>
+
+            <a href="#page4"
+               class="btn btn-dark">
+               Next →
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= PAGE 4 ================= -->
+
+    <div id="page4">
+
+        <h3 class="text-center mt-5 mb-3">
+            Page 4
+        </h3>
+
+        <div class="row g-3">
+
+            <!-- Product 13 -->
+            <div class="col-3">
+                <div class="card product-card shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3"
+                         class="card-img-top product-img"
+                         alt="Casual Hoodie">
+
+                    <div class="card-body text-center">
+                        <h5>Casual Hoodie</h5>
+
+                        <p class="price">₹1,399</p>
+
+                        <a href="#p13"
+                           class="btn btn-primary btn-sm">
+                           View Product
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- Product 14 -->
+            <div class="col-3">
+                <div class="card product-card shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3"
+                         class="card-img-top product-img"
+                         alt="Casual Sneakers">
+
+                    <div class="card-body text-center">
+                        <h5>Casual Sneakers</h5>
+
+                        <p class="price">₹2,199</p>
+
+                        <a href="#p14"
+                           class="btn btn-primary btn-sm">
+                           View Product
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- Product 15 -->
+            <div class="col-3">
+                <div class="card product-card shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa"
+                         class="card-img-top product-img"
+                         alt="Ladies Purse">
+
+                    <div class="card-body text-center">
+                        <h5>Ladies Purse</h5>
+
+                        <p class="price">₹1,899</p>
+
+                        <a href="#p15"
+                           class="btn btn-primary btn-sm">
+                           View Product
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- Product 16 -->
+            <div class="col-3">
+                <div class="card product-card shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a"
+                         class="card-img-top product-img"
+                         alt="Fitness Watch">
+
+                    <div class="card-body text-center">
+                        <h5>Fitness Watch</h5>
+
+                        <p class="price">₹2,799</p>
+
+                        <a href="#p16"
+                           class="btn btn-primary btn-sm">
+                           View Product
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <br>
+
+        <div class="text-center">
+
+            <a href="#page3"
+               class="btn btn-secondary">
+               ← Previous
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================================================= -->
+<!-- PRODUCT DETAILS -->
+<!-- ================================================= -->
+
+<div class="container mt-5">
+
+
+    <!-- Product 1 Detail -->
+    <div id="p1" class="product-detail">
+        <div class="card text-center p-4">
+            <h2>T-Shirt</h2>
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab"
+                 class="product-img mx-auto"
+                 style="max-width:250px;">
+            <h3 class="price mt-3">₹599</h3>
+            <p>Comfortable and stylish cotton T-Shirt.</p>
+            <a href="#home" class="btn btn-secondary">← Back</a>
+        </div>
+    </div>
+
+
+    <!-- Product 2 Detail -->
+    <div id="p2" class="product-detail">
+        <div class="card text-center p-4">
+            <h2>Sports Shoes</h2>
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff"
+                 class="product-img mx-auto"
+                 style="max-width:250px;">
+            <h3 class="price mt-3">₹1,999</h3>
+            <p>Comfortable sports shoes for daily use.</p>
+            <a href="#home" class="btn btn-secondary">← Back</a>
+        </div>
+    </div>
+
+
+    <!-- Product 3 Detail -->
+    <div id="p3" class="product-detail">
+        <div class="card text-center p-4">
+            <h2>Smart Watch</h2>
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+                 class="product-img mx-auto"
+                 style="max-width:250px;">
+            <h3 class="price mt-3">₹2,499</h3>
+            <p>Modern smartwatch with useful features.</p>
+            <a href="#home" class="btn btn-secondary">← Back</a>
+        </div>
+    </div>
+
+
+    <!-- Product 4 Detail -->
+    <div id="p4" class="product-detail">
+        <div class="card text-center p-4">
+            <h2>College Bag</h2>
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62"
+                 class="product-img mx-auto"
+                 style="max-width:250px;">
+            <h3 class="price mt-3">₹899</h3>
+            <p>Spacious and stylish college bag.</p>
+            <a href="#home" class="btn btn-secondary">← Back</a>
+        </div>
+    </div>
+
+
+    <!-- Product 5 Detail -->
+    <div id="p5" class="product-detail">
+        <div class="card text-center p-4">
+            <h2>Blue Jeans</h2>
+            <img src="https://images.unsplash.com/photo-1542272604-787c3835535d"
+                 class="product-img mx-auto"
+                 style="max-width:250px;">
+            <h3 class="price mt-3">₹1,299</h3>
+            <p>Classic blue jeans for casual wear.</p>
+            <a href="#home" class="btn btn-secondary">← Back</a>
+        </div>
+    </div>
+
+
+    <!-- Product 6 Detail -->
+    <div id="p6" class="product-detail">
+        <div class="card text-center p-4">
+            <h2>Headphones</h2>
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+                 class="product-img mx-auto"
+                 style="max-width:250px;">
+            <h3 class="price mt-3">₹1,499</h3>
+            <p>High-quality headphones with comfortable design.</p>
+            <a href="#home" class="btn btn-secondary">← Back</a>
+        </div>
+    </div>
+
+
+    <!-- Product 7 Detail -->
+    <div id="p7" class="product-detail">
+        <div class="card text-center p-4">
+            <h2>Sunglasses</h2>
+            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083"
+                 class="product-img mx-auto"
+                 style="max-width:250px;">
+            <h3 class="price mt-3">₹799</h3>
+            <p>Stylish sunglasses for everyday use.</p>
+            <a href="#home" class="btn btn-secondary">← Back</a>
+        </div>
+    </div>
+
+
+    <!-- Product 8 Detail -->
+    <div id="p8" class="product-detail">
+        <div class="card text-center p-4">
+            <h2>Handbag</h2>
+            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3"
+                 class="product-img mx-auto"
+                 style="max-width:250px;">
+            <h3 class="price mt-3">₹1,799</h3>
+            <p>Elegant handbag suitable for daily use.</p>
+            <a href="#home" class="btn btn-secondary">← Back</a>
+        </div>
+    </div>
+
+
+    <!-- Product 9 Detail -->
+    <div id="p9" class="product-detail">
+        <div class="card text-center p-4">
+            <h2>Women's Dress</h2>
+            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+                 class="product-img mx-auto"
+                 style="max-width:250px;">
+            <h3 class="price mt-3">₹1,599</h3>
+            <p>Beautiful and comfortable women's dress.</p>
+            <a href="#home" class="btn btn-secondary">← Back</a>
+        </div>
+    </div>
+
+
+    <!-- Product 10 Detail -->
+    <div id="p10" class="product-detail">
+        <div class="card text-center p-4">
+            <h2>Formal Shirt</h2>
+            <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10"
+                 class="product-img mx-auto"
+                 style="max-width:250px;">
+            <h3 class="price mt-3">₹1,099</h3>
+            <p>Smart formal shirt for college and office.</p>
+            <a href="#home" class="btn btn-secondary">← Back</a>
+        </div>
+    </div>
+
+
+    <!-- Product 11 Detail -->
+    <div id="p11" class="product-detail">
+        <div class="card text-center p-4">
+            <h2>Winter Jacket</h2>
+            <img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3"
+                 class="product-img mx-auto"
+                 style="max-width:250px;">
+            <h3 class="price mt-3">₹2,499</h3>
+            <p>Warm and stylish winter jacket.</p>
+            <a href="#home" class="btn btn-secondary">← Back</a>
+        </div>
+    </div>
+
+
+    <!-- Product 12 Detail -->
+    <div id="p12" class="product-detail">
+        <div class="card text-center p-4">
+            <h2>Leather Wallet</h2>
+            <img src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d"
+                 class="product-img mx-auto"
+                 style="max-width:250px;">
+            <h3 class="price mt-3">₹699</h3>
+            <p>Compact and stylish leather wallet.</p>
+            <a href="#home" class="btn btn-secondary">← Back</a>
+        </div>
+    </div>
+
+
+    <!-- Product 13 Detail -->
+    <div id="p13" class="product-detail">
+        <div class="card text-center p-4">
+            <h2>Casual Hoodie</h2>
+            <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3"
+                 class="product-img mx-auto"
+                 style="max-width:250px;">
+            <h3 class="price mt-3">₹1,399</h3>
+            <p>Soft and comfortable casual hoodie.</p>
+            <a href="#home" class="btn btn-secondary">← Back</a>
+        </div>
+    </div>
+
+
+    <!-- Product 14 Detail -->
+    <div id="p14" class="product-detail">
+        <div class="card text-center p-4">
+            <h2>Casual Sneakers</h2>
+            <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3"
+                 class="product-img mx-auto"
+                 style="max-width:250px;">
+            <h3 class="price mt-3">₹2,199</h3>
+            <p>Trendy casual sneakers for everyday wear.</p>
+            <a href="#home" class="btn btn-secondary">← Back</a>
+        </div>
+    </div>
+
+
+    <!-- Product 15 Detail -->
+    <div id="p15" class="product-detail">
+        <div class="card text-center p-4">
+            <h2>Ladies Purse</h2>
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa"
+                 class="product-img mx-auto"
+                 style="max-width:250px;">
+            <h3 class="price mt-3">₹1,899</h3>
+            <p>Elegant purse with a stylish design.</p>
+            <a href="#home" class="btn btn-secondary">← Back</a>
+        </div>
+    </div>
+
+
+    <!-- Product 16 Detail -->
+    <div id="p16" class="product-detail">
+        <div class="card text-center p-4">
+            <h2>Fitness Watch</h2>
+            <img src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a"
+                 class="product-img mx-auto"
+                 style="max-width:250px;">
+            <h3 class="price mt-3">₹2,799</h3>
+            <p>Smart fitness watch for tracking daily activities.</p>
+            <a href="#home" class="btn btn-secondary">← Back</a>
+        </div>
+    </div>
+
+</div>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+
+    <p class="mb-0">
+        © 2026 cartly | Bootstrap Webpage
+    </p>
+
+</footer>
+
+</body>
+</html>

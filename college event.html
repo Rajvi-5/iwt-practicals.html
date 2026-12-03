@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>College Event - TechFest 2026</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 35px;
+        }
+
+        header h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #141e30;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #5dade2;
+        }
+
+        /* Main Content */
+        main {
+            width: 90%;
+            max-width: 1100px;
+            margin: 30px auto;
+        }
+
+        section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #243b55;
+        }
+
+        /* Event Image */
+        .event-image {
+            width: 100%;
+            max-height: 450px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        /* Event Details */
+        .details {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .detail-box {
+            background-color: #eaf2f8;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        .detail-box h3 {
+            color: #243b55;
+        }
+
+        /* Multimedia */
+        audio,
+        video {
+            width: 100%;
+            margin-top: 15px;
+        }
+
+        /* Register Button */
+        .register {
+            display: inline-block;
+            background-color: #243b55;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+
+        .register:hover {
+            background-color: #3498db;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #141e30;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 700px) {
+            .details {
+                grid-template-columns: 1fr;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header id="home">
+        <h1>TECHFEST 2026</h1>
+        <p>Annual Technical & Cultural Festival</p>
+        <p>Department of Computer Science</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Event</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#media">Media</a>
+        <a href="#register">Register</a>
+    </nav>
+
+    <main>
+
+        <!-- EVENT IMAGE -->
+        <section id="about">
+
+            <h2>Welcome to TechFest 2026</h2>
+
+            <!-- IMAGE ELEMENT -->
+            <img src="event.jpg"
+                 alt="College students participating in a technical event"
+                 class="event-image"
+                 width="1000"
+                 height="450">
+
+            <p>
+                TechFest 2026 is the annual college technical and cultural
+                festival. Students can participate in coding competitions,
+                robotics, quizzes, workshops, music and cultural events.
+            </p>
+
+        </section>
+
+        <!-- EVENT DETAILS -->
+        <section>
+
+            <h2>Event Details</h2>
+
+            <div class="details">
+
+                <div class="detail-box">
+                    <h3>📅 Date</h3>
+                    <p>15 December 2026</p>
+                </div>
+
+                <div class="detail-box">
+                    <h3>📍 Venue</h3>
+                    <p>College Auditorium</p>
+                </div>
+
+                <div class="detail-box">
+                    <h3>⏰ Time</h3>
+                    <p>9:00 AM - 6:00 PM</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- EVENT SCHEDULE -->
+        <section id="schedule">
+
+            <h2>Event Schedule</h2>
+
+            <ul>
+                <li>09:00 AM - Inauguration Ceremony</li>
+                <li>10:00 AM - Coding Competition</li>
+                <li>12:00 PM - Robotics Workshop</li>
+                <li>02:00 PM - Quiz Competition</li>
+                <li>04:00 PM - Cultural Performances</li>
+                <li>06:00 PM - Prize Distribution</li>
+            </ul>
+
+        </section>
+
+        <!-- AUDIO -->
+        <section id="media">
+
+            <h2>Event Theme Music</h2>
+
+            <p>Listen to the official TechFest theme music:</p>
+
+            <!-- AUDIO ELEMENT -->
+            <audio controls>
+                <source src="theme-music.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+
+        </section>
+
+        <!-- VIDEO -->
+        <section>
+
+            <h2>Event Promo Video</h2>
+
+            <p>Watch the promotional video for TechFest:</p>
+
+            <!-- VIDEO ELEMENT -->
+            <video controls width="800" height="450" poster="event-poster.jpg">
+
+                <source src="techfest-video.mp4" type="video/mp4">
+
+                Your browser does not support the video element.
+
+            </video>
+
+        </section>
+
+        <!-- REGISTRATION -->
+        <section id="register">
+
+            <h2>Registration</h2>
+
+            <p>
+                Interested students can register for TechFest 2026
+                using the registration form.
+            </p>
+
+            <a href="registration.html" class="register">
+                Register Now
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 TechFest | Department of Computer Science</p>
+        <p>Email: techfest@example.com</p>
+    </footer>
+
+</body>
+
+</html>

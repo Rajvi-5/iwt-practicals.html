@@ -1,0 +1,23 @@
+.external{color:#8a2be2;font-size:18px;font-weight:bold;text-transform:uppercase} .card{box-shadow:0 5px 15px #0002}
+
+===== 23-24_student_profile_selectors.html =====
+
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Student Profile - Selectors</title>
+<style>
+*{box-sizing:border-box} body{font-family:Arial;background:#f3f5f8;margin:0}.profile{max-width:650px;margin:40px auto;background:white;padding:25px;border-radius:15px}
+#student-name{color:#17365d}.student p{color:#555}.student .highlight{background:#fff0b3;padding:4px}
+input[type="email"]{border:2px solid #4b8}.student h2,.student p{margin-bottom:8px}.student h2{font-size:28px}
+.profile{color:#333} .student{font-family:inherit} /* inheritance */ 
+</style></head><body>
+<div class="profile student"><h2 id="student-name">Rajvi Sharma</h2><p>Roll No: 2610990671</p><p class="highlight">B.Tech CSE - 1st Year</p><label>Email: <input type="email" value="student@example.com"></label></div>
+</body></html>
+
+===== 25-26_box_model_card.html =====
+
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Product Card - Box Model</title>
+<style>
+*{box-sizing:border-box}body{font-family:Arial;background:#f2f4f8;margin:0}.card{width:330px;min-height:430px;margin:50px auto;padding:22px;border:4px solid #17365d;border-radius:16px;background:white;box-shadow:0 8px 20px #0002}
+.card img{width:100%;height:170px;object-fit:cover;border-radius:10px}.price{font-size:24px;font-weight:bold}.btn{display:inline-block;padding:12px 18px;background:#17365d;color:white;text-decoration:none;border-radius:8px}
+</style></head><body><article class="card"><img src="https://via.placeholder.com/600x300?text=Product" alt="Product image"><h2>Smart Study Kit</h2><p>Useful stationery and study accessories for students.</p><p class="price">₹999</p><a class="btn" href="#">Buy Now</a></article></body></html>

@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration Portal</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f7;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 800px;
+            margin: 30px auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        h2 {
+            text-align: center;
+            color: #243b55;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 7px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="number"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #bbb;
+            border-radius: 5px;
+            font-size: 15px;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+
+        .options {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .options label {
+            font-weight: normal;
+            display: inline;
+        }
+
+        .buttons {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        button {
+            padding: 12px 25px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .submit-btn {
+            background-color: #243b55;
+            color: white;
+        }
+
+        .reset-btn {
+            background-color: #777;
+            color: white;
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+
+        footer {
+            background-color: #141e30;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Student Registration Portal</h1>
+        <p>Online Student Information Registration Form</p>
+    </header>
+
+    <!-- REGISTRATION FORM -->
+    <div class="container">
+
+        <h2>Student Registration Form</h2>
+
+        <form action="#" method="post">
+
+            <!-- TEXT FIELD -->
+            <div class="form-group">
+                <label for="fullname">Full Name:</label>
+
+                <input type="text"
+                       id="fullname"
+                       name="fullname"
+                       placeholder="Enter your full name"
+                       required>
+            </div>
+
+            <!-- EMAIL FIELD -->
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Enter your email"
+                       required>
+            </div>
+
+            <!-- PASSWORD FIELD -->
+            <div class="form-group">
+                <label for="password">Password:</label>
+
+                <input type="password"
+                       id="password"
+                       name="password"
+                       placeholder="Enter your password"
+                       required>
+            </div>
+
+            <!-- NUMBER FIELD -->
+            <div class="form-group">
+                <label for="age">Age:</label>
+
+                <input type="number"
+                       id="age"
+                       name="age"
+                       min="16"
+                       max="30"
+                       placeholder="Enter your age"
+                       required>
+            </div>
+
+            <!-- DATE FIELD -->
+            <div class="form-group">
+                <label for="dob">Date of Birth:</label>
+
+                <input type="date"
+                       id="dob"
+                       name="dob"
+                       required>
+            </div>
+
+            <!-- RADIO BUTTONS -->
+            <div class="form-group">
+
+                <label>Gender:</label>
+
+                <div class="options">
+
+                    <label>
+                        <input type="radio"
+                               name="gender"
+                               value="male"
+                               required>
+                        Male
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                               name="gender"
+                               value="female">
+                        Female
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                               name="gender"
+                               value="other">
+                        Other
+                    </label>
+
+                </div>
+
+            </div>
+
+            <!-- DROPDOWN LIST -->
+            <div class="form-group">
+
+                <label for="course">Select Course:</label>
+
+                <select id="course"
+                        name="course"
+                        required>
+
+                    <option value="">-- Select a Course --</option>
+                    <option value="btech-cse">
+                        B.Tech Computer Science
+                    </option>
+                    <option value="btech-it">
+                        B.Tech Information Technology
+                    </option>
+                    <option value="bca">
+                        Bachelor of Computer Applications
+                    </option>
+                    <option value="bba">
+                        Bachelor of Business Administration
+                    </option>
+                    <option value="mca">
+                        Master of Computer Applications
+                    </option>
+
+                </select>
+
+            </div>
+
+            <!-- CHECKBOXES -->
+            <div class="form-group">
+
+                <label>Hobbies:</label>
+
+                <div class="options">
+
+                    <label>
+                        <input type="checkbox"
+                               name="hobby"
+                               value="coding">
+                        Coding
+                    </label>
+
+                    <label>
+                        <input type="checkbox"
+                               name="hobby"
+                               value="sports">
+                        Sports
+                    </label>
+
+                    <label>
+                        <input type="checkbox"
+                               name="hobby"
+                               value="music">
+                        Music
+                    </label>
+
+                    <label>
+                        <input type="checkbox"
+                               name="hobby"
+                               value="reading">
+                        Reading
+                    </label>
+
+                </div>
+
+            </div>
+
+            <!-- TEXT AREA -->
+            <div class="form-group">
+
+                <label for="address">Address:</label>
+
+                <textarea id="address"
+                          name="address"
+                          placeholder="Enter your complete address"
+                          required></textarea>
+
+            </div>
+
+            <!-- CITY DROPDOWN -->
+            <div class="form-group">
+
+                <label for="city">City:</label>
+
+                <select id="city" name="city">
+
+                    <option value="">-- Select City --</option>
+                    <option value="delhi">Delhi</option>
+                    <option value="mumbai">Mumbai</option>
+                    <option value="chandigarh">Chandigarh</option>
+                    <option value="ludhiana">Ludhiana</option>
+                    <option value="amritsar">Amritsar</option>
+
+                </select>
+
+            </div>
+
+            <!-- BUTTONS -->
+            <div class="buttons">
+
+                <button type="submit" class="submit-btn">
+                    Submit Registration
+                </button>
+
+                <button type="reset" class="reset-btn">
+                    Reset Form
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Student Registration Portal</p>
+        <p>All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>

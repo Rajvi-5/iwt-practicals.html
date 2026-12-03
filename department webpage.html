@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Department of Computer Science</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 16px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #141e30;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #5dade2;
+        }
+
+        /* Main Content */
+        main {
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            gap: 20px;
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* Sections */
+        section {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        section h2 {
+            color: #243b55;
+            margin-bottom: 15px;
+        }
+
+        /* Articles */
+        article {
+            background-color: #f8f9fa;
+            padding: 18px;
+            margin: 15px 0;
+            border-left: 5px solid #3498db;
+            border-radius: 5px;
+        }
+
+        article h3 {
+            color: #2c3e50;
+            margin-bottom: 8px;
+        }
+
+        /* Aside */
+        aside {
+            background-color: #eaf2f8;
+            padding: 20px;
+            border-radius: 10px;
+            height: fit-content;
+        }
+
+        aside h2 {
+            color: #243b55;
+            margin-bottom: 15px;
+        }
+
+        aside ul {
+            list-style-type: none;
+        }
+
+        aside li {
+            padding: 8px 0;
+            border-bottom: 1px solid #ccc;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #141e30;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            main {
+                grid-template-columns: 1fr;
+            }
+
+            nav a {
+                display: block;
+                margin: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Department of Computer Science</h1>
+        <p>Welcome to the Department of Computer Science & Engineering</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#faculty">Faculty</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <div>
+
+            <!-- SECTION -->
+            <section id="home">
+                <h2>Welcome to Our Department</h2>
+
+                <p>
+                    The Department of Computer Science provides students
+                    with knowledge and practical skills in programming,
+                    software development, databases, networking and
+                    emerging technologies.
+                </p>
+            </section>
+
+            <!-- SECTION WITH ARTICLES -->
+            <section id="about">
+                <h2>About the Department</h2>
+
+                <article>
+                    <h3>Our Vision</h3>
+                    <p>
+                        To develop skilled and innovative computer
+                        professionals capable of solving real-world
+                        problems using technology.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Our Mission</h3>
+                    <p>
+                        We provide quality education, practical learning
+                        and opportunities for students to explore modern
+                        technologies.
+                    </p>
+                </article>
+            </section>
+
+            <!-- COURSES SECTION -->
+            <section id="courses">
+                <h2>Courses Offered</h2>
+
+                <article>
+                    <h3>B.Tech Computer Science</h3>
+                    <p>
+                        A four-year undergraduate program covering
+                        programming, data structures, databases,
+                        operating systems and web development.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>M.Tech Computer Science</h3>
+                    <p>
+                        An advanced program focusing on research,
+                        advanced computing and specialized technologies.
+                    </p>
+                </article>
+            </section>
+
+            <!-- FACULTY SECTION -->
+            <section id="faculty">
+                <h2>Faculty</h2>
+
+                <article>
+                    <h3>Dr. Mohammad Shauib Khan</h3>
+                    <p>Mentor</p>
+                </article>
+
+                <article>
+                    <h3>Prof. renu popli</h3>
+                    <p>Assistant Professor - Web Technologies</p>
+                </article>
+            </section>
+
+        </div>
+
+        <!-- ASIDE -->
+        <aside>
+            <h2>Latest Updates</h2>
+
+            <ul>
+                <li>📢 Admissions are now open.</li>
+                <li>💻 Web Development Workshop</li>
+                <li>🏆 Coding Competition</li>
+                <li>📅 Department Seminar</li>
+                <li>🎓 Placement Training</li>
+            </ul>
+
+            <br>
+
+            <h2>Quick Links</h2>
+
+            <p>
+                <a href="https://www.google.com" target="_blank">
+                    University Website
+                </a>
+            </p>
+
+            <p>
+                <a href="mailto:csdepartment@example.com">
+                    Email Department
+                </a>
+            </p>
+        </aside>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+        <p>&copy; 2026 Department of Computer Science</p>
+        <p>Email: csdepartment@example.com | Phone: +91 98765 43210</p>
+        <p>All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
