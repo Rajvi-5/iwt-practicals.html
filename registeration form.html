@@ -1,7 +1,70 @@
+```html
 <!DOCTYPE html>
 <html>
 <head>
     <title>Student Registration Form</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        h1 {
+            text-align: center;
+            padding: 20px;
+            background-color: lightblue;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+
+        form {
+            width: 500px;
+            margin: auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="number"],
+        input[type="date"],
+        select,
+        textarea {
+            padding: 8px;
+            margin: 8px 0;
+        }
+
+        .buttons {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            padding: 10px 25px;
+            margin: 5px 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        input[type="submit"] {
+            background-color: green;
+            color: white;
+        }
+
+        input[type="reset"] {
+            background-color: red;
+            color: white;
+        }
+
+    </style>
 </head>
 
 <body>
@@ -33,22 +96,15 @@
         <!-- Gender -->
         <label>Gender:</label>
 
-        <input type="radio"
-               id="male"
-               name="gender"
-               value="male"
-               required>
+        <input type="radio" id="male" name="gender"
+               value="male" required>
         <label for="male">Male</label>
 
-        <input type="radio"
-               id="female"
-               name="gender"
+        <input type="radio" id="female" name="gender"
                value="female">
         <label for="female">Female</label>
 
-        <input type="radio"
-               id="other"
-               name="gender"
+        <input type="radio" id="other" name="gender"
                value="other">
         <label for="other">Other</label>
 
@@ -76,28 +132,20 @@
         <!-- Hobbies -->
         <label>Hobbies:</label>
 
-        <input type="checkbox"
-               id="reading"
-               name="hobbies"
-               value="reading">
+        <input type="checkbox" id="reading"
+               name="hobbies" value="reading">
         <label for="reading">Reading</label>
 
-        <input type="checkbox"
-               id="music"
-               name="hobbies"
-               value="music">
+        <input type="checkbox" id="music"
+               name="hobbies" value="music">
         <label for="music">Music</label>
 
-        <input type="checkbox"
-               id="sports"
-               name="hobbies"
-               value="sports">
+        <input type="checkbox" id="sports"
+               name="hobbies" value="sports">
         <label for="sports">Sports</label>
 
-        <input type="checkbox"
-               id="coding"
-               name="hobbies"
-               value="coding">
+        <input type="checkbox" id="coding"
+               name="hobbies" value="coding">
         <label for="coding">Coding</label>
 
         <br><br>
@@ -106,17 +154,19 @@
         <label for="address">Address:</label>
         <br>
 
-        <textarea id="address"
-                  name="address"
-                  rows="5"
-                  cols="40"
-                  required></textarea>
+        <textarea id="address" name="address"
+                  rows="5" cols="40" required></textarea>
 
         <br><br>
 
         <!-- Buttons -->
-        <input type="submit" value="Submit">
-        <input type="reset" value="Reset">
+        <div class="buttons">
+
+            <input type="submit" value="Submit">
+
+            <input type="reset" value="Reset">
+
+        </div>
 
     </form>
 

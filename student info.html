@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -51,6 +52,21 @@
             border: none;
             border-radius: 5px;
             cursor: pointer;
+            font-size: 15px;
+        }
+
+        .register {
+            background-color: #28a745;
+            color: white;
+        }
+
+        .reset {
+            background-color: #dc3545;
+            color: white;
+        }
+
+        button:hover {
+            opacity: 0.85;
         }
     </style>
 </head>
@@ -78,4 +94,22 @@
         <input type="password" id="password" name="password"
                placeholder="Enter your password" required>
 
-        <!--
+        <!-- Register and Reset Buttons -->
+        <div class="buttons">
+
+            <button type="submit" class="register">
+                Register
+            </button>
+
+            <button type="reset" class="reset">
+                Reset
+            </button>
+
+        </div>
+
+    </form>
+
+</div>
+
+</body>
+</html>
