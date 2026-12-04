@@ -5,38 +5,50 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>College Event - TechFest 2026</title>
+    <title>AURORA 2026 | College Fest</title>
 
     <style>
-        body {
-            font-family: Arial, sans-serif;
+        * {
             margin: 0;
-            background-color: #f4f6f8;
-            color: #333;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
         }
 
-        /* Header */
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #eef4fa;
+            color: #1d3048;
+        }
+
+        /* HEADER */
         header {
-            background-color: #243b55;
+            background: linear-gradient(135deg, #07172e, #164c70, #4c91b8);
             color: white;
             text-align: center;
-            padding: 35px;
+            padding: 75px 20px;
         }
 
         header h1 {
-            font-size: 40px;
-            margin-bottom: 10px;
+            font-size: 55px;
+            letter-spacing: 8px;
+            margin-bottom: 15px;
         }
 
         header p {
             font-size: 18px;
+            color: #d7edff;
+            letter-spacing: 2px;
         }
 
-        /* Navigation */
+        /* NAVIGATION */
         nav {
-            background-color: #141e30;
-            padding: 15px;
+            background: #102c49;
+            padding: 20px;
             text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
         }
 
         nav a {
@@ -44,239 +56,400 @@
             text-decoration: none;
             margin: 0 20px;
             font-weight: bold;
+            transition: 0.3s;
         }
 
         nav a:hover {
-            color: #5dade2;
+            color: #78d4f4;
         }
 
-        /* Main Content */
-        main {
+        /* HERO SECTION */
+        .hero {
             width: 90%;
-            max-width: 1100px;
-            margin: 30px auto;
+            margin: 35px auto;
+            height: 330px;
+            border-radius: 22px;
+            background:
+                linear-gradient(rgba(5, 25, 45, 0.55),
+                rgba(5, 25, 45, 0.55)),
+                url("https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=1400")
+                center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
         }
 
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #64c9ee;
+            color: #102c49;
+            padding: 13px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 22px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: white;
+            transform: translateY(-4px);
+        }
+
+        /* COMMON SECTIONS */
         section {
-            background-color: white;
-            padding: 25px;
-            margin-bottom: 25px;
-            border-radius: 10px;
-            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            width: 90%;
+            margin: 50px auto;
         }
 
-        h2 {
-            color: #243b55;
+        section h2 {
+            color: #164c70;
+            font-size: 30px;
+            text-align: center;
+            margin-bottom: 28px;
         }
 
-        /* Event Image */
-        .event-image {
-            width: 100%;
-            max-height: 450px;
-            object-fit: cover;
-            border-radius: 10px;
-        }
-
-        /* Event Details */
+        /* EVENT DETAILS */
         .details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 22px;
+        }
+
+        .detail-card {
+            background: white;
+            padding: 28px;
+            width: 250px;
+            text-align: center;
+            border-radius: 18px;
+            box-shadow: 0 6px 20px #d0dfec;
+            transition: 0.3s;
+        }
+
+        .detail-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .detail-card h3 {
+            color: #287ca5;
+            margin-bottom: 12px;
+        }
+
+        /* EVENT GALLERY */
+        .gallery {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 15px;
+            gap: 20px;
         }
 
-        .detail-box {
-            background-color: #eaf2f8;
+        .gallery img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 16px;
+            transition: 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.04);
+        }
+
+        /* SCHEDULE TABLE */
+        .table-box {
+            overflow-x: auto;
+            background: white;
             padding: 20px;
+            border-radius: 18px;
+            box-shadow: 0 6px 20px #d0dfec;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
             text-align: center;
-            border-radius: 8px;
         }
 
-        .detail-box h3 {
-            color: #243b55;
+        th {
+            background: #164c70;
+            color: white;
+            padding: 16px;
         }
 
-        /* Multimedia */
-        audio,
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #dce8f1;
+        }
+
+        tr:hover {
+            background: #eaf6fc;
+        }
+
+        /* MEDIA BOXES */
+        .media-box {
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 18px;
+            box-shadow: 0 6px 20px #d0dfec;
+            text-align: center;
+        }
+
+        .media-box h3 {
+            color: #287ca5;
+            margin-bottom: 18px;
+        }
+
+        audio {
+            width: 100%;
+            max-width: 450px;
+        }
+
         video {
             width: 100%;
-            margin-top: 15px;
+            max-width: 750px;
+            border-radius: 15px;
         }
 
-        /* Register Button */
-        .register {
-            display: inline-block;
-            background-color: #243b55;
-            color: white;
-            padding: 12px 25px;
-            text-decoration: none;
-            border-radius: 5px;
-            margin-top: 15px;
-        }
-
-        .register:hover {
-            background-color: #3498db;
-        }
-
-        /* Footer */
+        /* FOOTER */
         footer {
-            background-color: #141e30;
+            background: #07172e;
             color: white;
             text-align: center;
-            padding: 20px;
+            padding: 35px 15px;
+            line-height: 2;
+            margin-top: 55px;
         }
 
-        /* Responsive Design */
+        footer a {
+            color: #78d4f4;
+            text-decoration: none;
+        }
+
+        /* RESPONSIVE DESIGN */
         @media (max-width: 700px) {
-            .details {
-                grid-template-columns: 1fr;
+            header h1 {
+                font-size: 37px;
             }
 
             nav a {
-                display: block;
-                margin: 10px;
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h2 {
+                font-size: 30px;
             }
         }
+
     </style>
 </head>
 
 <body>
 
     <!-- HEADER -->
-    <header id="home">
-        <h1>TECHFEST 2026</h1>
-        <p>Annual Technical & Cultural Festival</p>
-        <p>Department of Computer Science</p>
+    <header>
+        <h1>AURORA 2026</h1>
+        <p>THE ULTIMATE COLLEGE FEST</p>
+        <p>Music • Art • Technology • Celebration</p>
     </header>
 
     <!-- NAVIGATION -->
     <nav>
         <a href="#home">Home</a>
-        <a href="#about">About Event</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
         <a href="#schedule">Schedule</a>
         <a href="#media">Media</a>
-        <a href="#register">Register</a>
     </nav>
 
-    <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <h2>Where Dreams Meet Celebration ✨</h2>
 
-        <!-- EVENT IMAGE -->
-        <section id="about">
+        <p>Three Days. Endless Memories. One Incredible Experience.</p>
 
-            <h2>Welcome to TechFest 2026</h2>
+        <a href="#schedule" class="btn">Explore The Fest</a>
+    </section>
 
-            <!-- IMAGE ELEMENT -->
-            <img src="https://www.google.com/imgres?q=chitkara%20university&imgurl=https%3A%2F%2Fwww.chitkara.edu.in%2Fwp-content%2Fuploads%2F2026%2F11%2FKarwa-Chauth-thumb.webp&imgrefurl=https%3A%2F%2Fwww.chitkara.edu.in%2Fosa%2F&docid=SCAPYQrOGjRWuM&tbnid=ukA2hXZ_t81MdM&vet=12ahUKEwjbmZnsm7mYAxUdTmwGHScuA8AQnPAOegUI1gUQAA..i&w=800&h=400&hcb=2&ved=2ahUKEwjbmZnsm7mYAxUdTmwGHScuA8AQnPAOegUI1gUQAA
-                 class="event-image"
-                 width="1000"
-                 height="450">
+    <!-- ABOUT EVENT -->
+    <section id="about">
+        <h2>About The Event</h2>
 
-            <p>
-                TechFest 2026 is the annual college technical and cultural
-                festival. Students can participate in coding competitions,
-                robotics, quizzes, workshops, music and cultural events.
-            </p>
+        <div class="details">
 
-        </section>
-
-        <!-- EVENT DETAILS -->
-        <section>
-
-            <h2>Event Details</h2>
-
-            <div class="details">
-
-                <div class="detail-box">
-                    <h3>📅 Date</h3>
-                    <p>15 December 2026</p>
-                </div>
-
-                <div class="detail-box">
-                    <h3>📍 Venue</h3>
-                    <p>Exploretorium</p>
-                </div>
-
-                <div class="detail-box">
-                    <h3>⏰ Time</h3>
-                    <p>9:00 AM - 4:00 PM</p>
-                </div>
-
+            <div class="detail-card">
+                <h3>📅 Date</h3>
+                <p>20 - 22 December 2026</p>
             </div>
 
-        </section>
+            <div class="detail-card">
+                <h3>📍 Venue</h3>
+                <p>College Main Campus</p>
+            </div>
 
-        <!-- EVENT SCHEDULE -->
-        <section id="schedule">
+            <div class="detail-card">
+                <h3>🎭 Activities</h3>
+                <p>Music, Dance, Art and Technology</p>
+            </div>
 
-            <h2>Event Schedule</h2>
+        </div>
+    </section>
 
-            <ul>
-                <li>09:00 AM - Inauguration Ceremony</li>
-                <li>10:00 AM - Coding Competition</li>
-                <li>12:00 PM - Robotics Workshop</li>
-                <li>02:00 PM - Quiz Competition</li>
-                <li>04:00 PM - Cultural Performances</li>
-                <li>06:00 PM - Prize Distribution</li>
-            </ul>
+    <!-- IMAGE GALLERY -->
+    <section id="gallery">
+        <h2>Event Highlights 📸</h2>
 
-        </section>
+        <div class="gallery">
 
-        <!-- AUDIO -->
-        <section id="media">
+            <img
+                src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=600"
+                alt="Live music concert">
 
-            <h2>Event Theme Music</h2>
+            <img
+                src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=600"
+                alt="Music festival crowd">
 
-            <p>Listen to the official TechFest theme music:</p>
+            <img
+                src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600"
+                alt="Colorful college celebration">
 
-            <!-- AUDIO ELEMENT -->
+        </div>
+    </section>
+
+    <!-- EVENT SCHEDULE -->
+    <section id="schedule">
+        <h2>Event Schedule 🗓️</h2>
+
+        <div class="table-box">
+
+            <table>
+
+                <tr>
+                    <th>Time</th>
+                    <th>Event</th>
+                    <th>Venue</th>
+                </tr>
+
+                <tr>
+                    <td>10:00 AM</td>
+                    <td>Opening Ceremony</td>
+                    <td>Main Stage</td>
+                </tr>
+
+                <tr>
+                    <td>12:00 PM</td>
+                    <td>Dance Competition</td>
+                    <td>Auditorium</td>
+                </tr>
+
+                <tr>
+                    <td>02:00 PM</td>
+                    <td>Technical Events</td>
+                    <td>Computer Labs</td>
+                </tr>
+
+                <tr>
+                    <td>05:00 PM</td>
+                    <td>Live Music Concert</td>
+                    <td>Open Ground</td>
+                </tr>
+
+            </table>
+
+        </div>
+    </section>
+
+    <!-- AUDIO AND VIDEO -->
+    <section id="media">
+        <h2>Experience The Fest 🎵</h2>
+
+        <!-- AUDIO ELEMENT -->
+        <div class="media-box">
+
+            <h3>🎧 Event Music</h3>
+
+            <p>Listen to some music while exploring our event!</p>
+
+            <br>
+
             <audio controls>
-                <source src="theme-music.mp3" type="audio/mpeg">
-                Your browser does not support the audio element.
+                <source
+                    src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+                    type="audio/mpeg">
+
+                Your browser does not support audio.
             </audio>
 
-        </section>
+        </div>
 
-        <!-- VIDEO -->
-        <section>
+        <!-- VIDEO ELEMENT -->
+        <div class="media-box">
 
-            <h2>Event Promo Video</h2>
+            <h3>🎬 Event Video</h3>
 
-            <p>Watch the promotional video for TechFest:</p>
+            <p>Watch a video showcasing the festival atmosphere.</p>
 
-            <!-- VIDEO ELEMENT -->
-            <video controls width="800" height="450" poster="event-poster.jpg">
+            <br>
 
-                <source src="techfest-video.mp4" type="video/mp4">
+            <video controls poster="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=900">
 
-                Your browser does not support the video element.
+                <source
+                    src="https://www.w3schools.com/html/mov_bbb.mp4"
+                    type="video/mp4">
+
+                Your browser does not support video.
 
             </video>
 
-        </section>
+        </div>
 
-        <!-- REGISTRATION -->
-        <section id="register">
+    </section>
 
-            <h2>Registration</h2>
+    <!-- REGISTRATION -->
+    <section style="text-align:center;">
+        <h2>Ready To Join Us? 💙</h2>
 
-            <p>
-                Interested students can register for TechFest 2026
-                using the registration form.
-            </p>
+        <p>Be a part of the most exciting college celebration!</p>
 
-            <a href="registration.html" class="register">
-                Register Now
-            </a>
-
-        </section>
-
-    </main>
+        <a href="mailto:hargunpreet082008@gmail.com"
+           class="btn">
+            Contact For Registration
+        </a>
+    </section>
 
     <!-- FOOTER -->
     <footer>
-        <p>&copy; 2026 TechFest | Department of Computer Science</p>
-        <p>Email: techfest@example.com</p>
+        <h3>AURORA 2026</h3>
+
+        <p>Creating Memories That Last Forever.</p>
+
+        <p>
+            Contact:
+            <a href="mailto:hargunpreet082008@gmail.com">
+                hargunpreet082008@gmail.com
+            </a>
+        </p>
+
+        <p>© 2026 College Event | All Rights Reserved</p>
     </footer>
 
 </body>
-
 </html>
